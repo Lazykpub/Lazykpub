@@ -106,7 +106,7 @@ layout: default
 
 <h1 id="4">IPA файл для самостоятельной установки</h1>
 Версия приложения: v1b87, 02.12.2023г  
-🔗 <a href="https://t.me/thechannelnumberone/4" target="_blank" rel="noopener noreferrer">Скачать файл</a> для самостоятельной установки.<br>
+🔗 <a href="https://github.com/kinopubus/cinecitta/releases" target="_blank" rel="noopener noreferrer">Скачать файл</a> для самостоятельной установки.<br>
 
 [Наверх ⬆️](#toc)<br>
 
