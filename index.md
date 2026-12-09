@@ -14,6 +14,5 @@ layout: default
 ⟡ <a href="pages/pwa">**PWA (из браузеров)**</a>  
 ⟡ <a href="pages/android">**Android (TV и мобильные устройства)**</a>  
 ⟡ <a href="pages/smarttv">**Kino Watch на Smart TV**</a>  
-⟡ <a href="pages/fork">**Smart TV (не Android для старых ТВ) через Fork**</a> 
 
 
