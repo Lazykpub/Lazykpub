@@ -13,7 +13,7 @@ layout: default
 ⟡ [**Не запускается конкретный фильм/серия, сдвиг звука, низкое качество, субтитры не совпадают, озвучка не та.. Что делать?**](#6)  
 ⟡ [**Хочу чтобы добавили фильм/сериал, пропал фильм/сериал.**](#7)  
 ⟡ [**Как поменять email?**](8)  
-⟡ [**Telegram-чат пользователей поддержки приложений (Apple TV, iPhone/iPad, PWA, Android, Smart TV, Fork.**](#9)  
+⟡ [**Telegram-чат пользователей поддержки приложений (Apple TV, iPhone/iPad, PWA, Android, Smart TV.**](#9)  
 
 
 
@@ -30,14 +30,14 @@ layout: default
 ---
 
 <h1 id="2">Как оформить аккаунт Pro?</h1>
-Оформить аккаунт Pro всегда можно <a href="https://kino.pub/donate" target="_blank" rel="noopener noreferrer">**на сайте**</a>, пункт меню - **Купить / Продлить Pro**. 
+Оформить аккаунт Pro всегда можно <a href="https://kino.watch/donate" target="_blank" rel="noopener noreferrer">**на сайте**</a>, пункт меню - **Купить / Продлить Pro**. 
 <div style="text-align: center;">
   <img src="https://lazykpub.github.io/Lazykpub/assets/images/pay-kpservice.png" alt="Оформить аккаунт Pro." style="max-width: 100%; height: auto; cursor: pointer;" onclick="this.style.maxWidth = this.style.maxWidth === '100%' ? '100vw' : '100%';"><br>
   Оформить аккаунт Pro.
 </div><br>
 
 ### После оплаты дни на аккаунт в автоматическом режиме не зачислились
-Если в течение 2 часов после оплаты ничего не произошло, напишите на 🔗 <a href="mailto:support@kino.pub" target="_blank" rel="noopener noreferrer">**почту**</a> и мы вам поможем!
+Если в течение 2 часов после оплаты ничего не произошло, напишите на 🔗 <a href="mailto:support@kino.watch" target="_blank" rel="noopener noreferrer">**почту**</a> и мы вам поможем!
 
 
 [Наверх ⬆️](#toc)<br>
@@ -57,7 +57,7 @@ layout: default
 К работе приложений пресональное зеркало не имеет никакого отношения!</div><br>
 
 **Ссылка для получения Персонального зеркала:**  
-🔗 <a href="https://mos-gorsud.site" target="_blank" rel="noopener noreferrer">**https://mos-gorsud.site**</a> - при входе вводите свой  Логин/Пароль для сайта Кинопаба.
+🔗 <a href="https://mos-gorsud.live" target="_blank" rel="noopener noreferrer">**https://mos-gorsud.site**</a> - при входе вводите свой  Логин/Пароль для сайта Кинопаба.
 
 Если ссылка не открывается - один раз для регистрации воспользуйтесь VPN.
 
@@ -142,7 +142,7 @@ layout: default
   Смена email.
 </div><br>
 
-Если доступа к вашему старому email нет, напишите нам на 🔗 <a href="mailto:support@kino.pub" target="_blank" rel="noopener noreferrer">**почту**</a> и мы вам поможем.
+Если доступа к вашему старому email нет, напишите нам на 🔗 <a href="mailto:support@kino.watch" target="_blank" rel="noopener noreferrer">**почту**</a> и мы вам поможем.
 
 
 
@@ -150,10 +150,10 @@ layout: default
 
 ---
 
-<h1 id="9">Telegram-чат пользователей поддержки приложений (Apple TV, iPhone/iPad, PWA, Android, Smart TV, Fork.</h1>
+<h1 id="9">Telegram-чат пользователей поддержки приложений (Apple TV, iPhone/iPad, PWA, Android, Smart TV.</h1>
 Ссылку на Telegram-чат всегда можно найти на сайте, пункт меню **Telegram**.  
 🔗 <a href="https://tg.kprtfm.com/" target="_blank" rel="noopener noreferrer">**Ссылка на актуальный Telegram-чат пользователей**</a>.  
-Чат разбит на топики по темам:  Apple TV, iPhone/iPad, PWA, Android, Smart TV, Fork.  
+Чат разбит на топики по темам:  Apple TV, iPhone/iPad, PWA, Android, Smart TV.  
 Выбирайте свою тему и пишите только в нужный топик!  
 
 ### Блокировка в Telegram-чате
@@ -161,7 +161,7 @@ layout: default
 > <div style="background-color: #E9EAFC; color: #000000; padding: 10px;">‼️Во избежании блокировок или отправки в режим RO при входе в топик обязательно читайте приветственное сообщение - в нём все инструкции, ссылкии и объявления!</div><br>
 
 При незначительных нарушениях могут отправить в режим RO (Reed Only - только чтение). Банят в чате крайне редко. Раз вас забанили, значит, вы зашли в чат, начали сразу писать и не читали объявление/сообщения выше, а там было или важное объявление, или ответы на ваш вопрос, или же не реагировали на неоднократные предупреждения.. Восстановить, скорее всего, невозможно.  
-**Официальная поддержка сервиса** только по 🔗 <a href="mailto:support@kino.pub" target="_blank" rel="noopener noreferrer">**email**</a> или на сайте пункт меню «**Контакты**».
+**Официальная поддержка сервиса** только по 🔗 <a href="mailto:support@kino.watch" target="_blank" rel="noopener noreferrer">**email**</a> или на сайте пункт меню «**Контакты**».
 <div style="text-align: center;">
   <img src="https://lazykpub.github.io/Lazykpub/assets/images/tg-kpservice.jpeg" alt="Telegram-чат пользователей." style="max-width: 100%; height: auto; cursor: pointer;" onclick="this.style.maxWidth = this.style.maxWidth === '100%' ? '100vw' : '100%';"><br>
   Telegram-чат пользователей.
